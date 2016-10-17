@@ -1,8 +1,8 @@
 Welcome to the Argo-DSTU2 wiki!
 
-[Link](#.html) to current published version.
+##[Link](#.html) to current published version.
 
-See [Issues](https://github.com/Healthedata1/Argo-DSTU2/issues) for todos and issues.
+##See [Issues](https://github.com/Healthedata1/Argo-DSTU2/issues) for todos and issues.
 
 ###General approach:
 1. create spreadsheets from the [argowiki](http://argonautwiki.hl7.org/index.php?title=Implementation_Guide#Requirements_per_Resource_Type)
