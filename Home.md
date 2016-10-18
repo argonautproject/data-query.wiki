@@ -11,7 +11,7 @@ initially just create the Structuredefinitions and add to Wiki:
 1. create spreadsheets from the [argowiki](http://argonautwiki.hl7.org/index.php?title=Implementation_Guide#Requirements_per_Resource_Type)
    - create valuesets, codesystems and mappings from argowiki.
    - steps:
-      - change metadata - see png
+      - change metadata - see ![](https://github.com/Healthedata1/Argo-DSTU2/blob/master/metdatasheet-notes.png)
       - change tab name to match published.structure name in metadata =  "Argonaut-[Type]"
       - change Profile Name to match name in metadata = Argonaut [Type] Profile
       - Match to us-core STU3 spreadsheet ( copy and paste or add remove line one by one. )
