@@ -18,6 +18,7 @@ initially just create the Structuredefinitions and add to Wiki:
           - check for element name changes between versions and review the IG text to check
       - update valuesets and references where needed to get to publish - create issues to to go back and fix.
          - for valuesets update **both** the ig.json file and daf.xml ig resource file.  use the url in the binding in the spreadsheet.
+      - add spreadsheet to ig.json
 
 
 1. update and edit all current issues from argowiki
