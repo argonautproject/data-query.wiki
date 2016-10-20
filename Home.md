@@ -1,6 +1,6 @@
 Welcome to the Argo-DSTU2 wiki!
 
-##[Link](http://healthedatainc.com/go-ftp/Argo-DSTU2/) to current published version.
+##[Link](http://ig.fhir.me/Healthedata1/Argo-DSTU2) to current published version.
 
 ##See [Issues](https://github.com/Healthedata1/Argo-DSTU2/issues) for todos and issues.
 
