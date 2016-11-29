@@ -40,10 +40,10 @@ A server is capable of returning at references to documents for a patient using:
 
 *Response Class:*
 
-(Status 200): successful operation
-(Status 400): invalid parameter
-(Status 401/4xx): unauthorized request
-(Status 403): insufficient scope
+- (Status 200): successful operation
+- (Status 400): invalid parameter
+- (Status 401/4xx): unauthorized request
+- (Status 403): insufficient scope
 
 Example:
 
@@ -58,10 +58,10 @@ Example:
 
 *Response Class:*
 
-(Status 200): successful operation
-(Status 400): invalid parameter
-(Status 401/4xx): unauthorized request
-(Status 403): insufficient scope
+ - (Status 200): successful operation
+ - (Status 400): invalid parameter
+ - (Status 401/4xx): unauthorized request
+ - (Status 403): insufficient scope
 
 Example:
 
