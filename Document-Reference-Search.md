@@ -130,7 +130,7 @@ Example:
 
 *Support:* Optional to support search by patient and type and date range.
 
-*Implementation Notes:* Search for CCD documents from the last encounter and MAY search for other document types from the last encounter as well. Fetches a bundle of DocumentReference resources for the specified patient.  ([how to search by reference]), ([how to search by token]), and ([how to search by date]).
+*Implementation Notes:* Search for the specified document types from the context period for a patient. Server returns at least CCD document references and MAY search for other document types as well. Fetches a bundle of all DocumentReference resources for the specified patient for a given time period and document type.  ([how to search by reference]), ([how to search by token]), and ([how to search by date]).
 
 *Response Class:*
 
