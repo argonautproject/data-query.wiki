@@ -34,6 +34,8 @@ A server is capable of returning at references to documents for a patient using:
 - A server has ensured that every API request includes a valid Authorization token, supplied via:Authorization: Bearer {server-specific-token-here}
 - A server has rejected any unauthorized requests by returning an HTTP 401 Unauthorized response code.
 
+----
+
 **`GET [base]/DocumentReference?patient=[id]`**
 
 *Support:* Mandatory to support search by patient.
@@ -106,6 +108,8 @@ A client **SHOULD** be capable of connecting to a server and fetching references
 	
 - A server has ensured that every API request includes a valid Authorization token, supplied via:Authorization: Bearer {server-specific-token-here}
 - A server has rejected any unauthorized requests by returning an HTTP 401 Unauthorized response code.
+
+-----
 
 **`GET [base]/DocumentReference/$docref?patient=[id]`**
 
