@@ -65,7 +65,7 @@ Example:
 
 Example:
 
-[GET https://fhir-open-api-dstu2.smarthealthit.org/DocumentReference?patient=2169591](https://fhir-open-api-dstu2.smarthealthit.org/DocumentReference?patient=2169591)
+[GET https://fhir-open-api-dstu2.smarthealthit.org/DocumentReference?patient=2169591&type=34133-9&period=ge2016-01-01](https://fhir-open-api-dstu2.smarthealthit.org/DocumentReference?patient=2169591&type=34133-9&period=ge2016-01-01)
 
 
   [(how to search by reference)]: http://hl7.org/fhir/DSTU2/search.html#reference
